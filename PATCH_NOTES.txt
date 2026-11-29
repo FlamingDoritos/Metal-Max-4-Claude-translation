@@ -1,6 +1,6 @@
 Metal Max 4: Gekkou no Diva - English Translation Patch (work in progress)
 ==========================================================================
-Version: 0.9.76 (unofficial fan translation) - 100% of the game's text strings
+Version: 0.9.77 (unofficial fan translation) - 100% of the game's text strings
 Game:    Metal Max 4: Gekkou no Diva (Japan), 3DS, Title ID 00040000000AFD00
 
 This is a LayeredFS mod: it does not modify your ROM file. The folder
@@ -16,6 +16,11 @@ WHAT'S TRANSLATED
 - The in-game Guide: every quest objective and quest description.
 - WANTED monster info, bar rumors, Hunter Office special requests,
   quest titles, rental-tank descriptions, encounter-area names.
+
+CHANGES IN 0.9.77
+- Overweight tank messages ("Racer is 0.40t overweight.", the offer to
+  remove armor tiles, and "Removed 40 of Racer's armor tiles.") now
+  fill their lines instead of breaking early.
 
 CHANGES IN 0.9.76
 - Tank names can now be up to 8 letters (was 7), like character names,
