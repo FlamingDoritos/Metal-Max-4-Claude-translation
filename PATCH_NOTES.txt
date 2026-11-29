@@ -1,6 +1,6 @@
 Metal Max 4: Gekkou no Diva - English Translation Patch (work in progress)
 ==========================================================================
-Version: 0.9.73 (unofficial fan translation) - 100% of the game's text strings
+Version: 0.9.74 (unofficial fan translation) - 100% of the game's text strings
 Game:    Metal Max 4: Gekkou no Diva (Japan), 3DS, Title ID 00040000000AFD00
 
 This is a LayeredFS mod: it does not modify your ROM file. The folder
@@ -16,6 +16,12 @@ WHAT'S TRANSLATED
 - The in-game Guide: every quest objective and quest description.
 - WANTED monster info, bar rumors, Hunter Office special requests,
   quest titles, rental-tank descriptions, encounter-area names.
+
+CHANGES IN 0.9.74
+- Riki (Moonlight hideout): when he offers to ask Moonlight's boss for
+  you, the reply choice is now "I'd appreciate it" instead of "Please
+  teach me" (Japanese "yoroshiku onegai shimasu"; "Please teach me"
+  only fits Jaguar's pupil offer, where it stays).
 
 CHANGES IN 0.9.73
 - Hunter Office request descriptions (41 requests) are re-wrapped to
