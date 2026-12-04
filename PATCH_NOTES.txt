@@ -1,6 +1,6 @@
 Metal Max 4: Gekkou no Diva - English Translation Patch (work in progress)
 ==========================================================================
-Version: 0.9.86 (unofficial fan translation) - 100% of the game's text strings
+Version: 0.9.87 (unofficial fan translation) - 100% of the game's text strings
 Game:    Metal Max 4: Gekkou no Diva (Japan), 3DS, Title ID 00040000000AFD00
 
 This is a LayeredFS mod: it does not modify your ROM file. The folder
@@ -16,6 +16,16 @@ WHAT'S TRANSLATED
 - The in-game Guide: every quest objective and quest description.
 - WANTED monster info, bar rumors, Hunter Office special requests,
   quest titles, rental-tank descriptions, encounter-area names.
+
+CHANGES IN 0.9.87
+- Weapons that only the dog can equip (the Pochi weapons, Nappo
+  Vulcan, Bear Claw, Shred Claw and Rip Claw - 21 in all) now show
+  "Dog Weapon" instead of "Human Weapon". Weapons both people and the
+  dog can use still show "Human Weapon".
+- Tsukune Head: description condensed to two lines; switching it on
+  now says "Switched on the Tsukune Head!".
+- Members Card: "All done! Here's your Members Card." now fits on one
+  line.
 
 CHANGES IN 0.9.86
 - Tsukune Head (switching on the Yakitori Radar): Tsukune's
