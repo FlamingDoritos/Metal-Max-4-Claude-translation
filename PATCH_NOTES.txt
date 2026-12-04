@@ -1,6 +1,6 @@
 Metal Max 4: Gekkou no Diva - English Translation Patch (work in progress)
 ==========================================================================
-Version: 0.9.83 (unofficial fan translation) - 100% of the game's text strings
+Version: 0.9.84 (unofficial fan translation) - 100% of the game's text strings
 Game:    Metal Max 4: Gekkou no Diva (Japan), 3DS, Title ID 00040000000AFD00
 
 This is a LayeredFS mod: it does not modify your ROM file. The folder
@@ -16,6 +16,11 @@ WHAT'S TRANSLATED
 - The in-game Guide: every quest objective and quest description.
 - WANTED monster info, bar rumors, Hunter Office special requests,
   quest titles, rental-tank descriptions, encounter-area names.
+
+CHANGES IN 0.9.84
+- Negima's Yakitori Radar instructions: "To stop the Yakitori Radar,
+  touch the [OFF] button in the lower left of the bottom screen" was
+  split across two boxes; it is now one box.
 
 CHANGES IN 0.9.83
 - Quest titles keep their own punctuation inside the quotes:
