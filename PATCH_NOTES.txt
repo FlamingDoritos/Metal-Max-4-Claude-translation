@@ -1,6 +1,6 @@
 Metal Max 4: Gekkou no Diva - English Translation Patch (work in progress)
 ==========================================================================
-Version: 0.9.90 (unofficial fan translation) - 100% of the game's text strings
+Version: 0.9.96 (unofficial fan translation) - 100% of the game's text strings
 Game:    Metal Max 4: Gekkou no Diva (Japan), 3DS, Title ID 00040000000AFD00
 
 This is a LayeredFS mod: it does not modify your ROM file. The folder
@@ -17,11 +17,45 @@ WHAT'S TRANSLATED
 - WANTED monster info, bar rumors, Hunter Office special requests,
   quest titles, rental-tank descriptions, encounter-area names.
 
+CHANGES IN 0.9.96
+- Beauty Machine warning: when several appear, both "Warning!"s now
+  stay on the first line ("Beauty Machine A: Warning! Warning! / Leave
+  the area or we will open fire!"). The line is kept together so the
+  word wrap can't split it and push the second line off-screen (battle
+  text has no box, so the extra width doesn't matter).
+
+CHANGES IN 0.9.95
+- Beauty Machine warning: first attempt at the two-line fix (superseded
+  by 0.9.96).
+
+CHANGES IN 0.9.94
+- Dr. Mince: selling circuitry now says "handed over 9 pieces of
+  circuitry", or "handed over one piece of circuitry" when you sell a
+  single one. This adds a modified script (romfs/script/H03/
+  H03_INN1F.nut) that picks the singular message when the count is 1.
+- "You have X pieces of circuitry in all" (only appears with 2 or
+  more) and the other circuitry hand-over ("handed over 10 pieces of
+  circuitry") now name the item too.
+
+CHANGES IN 0.9.93
+- Zukiya reunion (Riki's bar): the hero's answers to "How've you been?"
+  now read "Never better!" (was "Of course!") and "Something on your
+  mind?" (was "Were you deep in thought?"), matching her replies.
+- Dr. Mince: the sell choice "Just 1" is now "Just one".
+
+CHANGES IN 0.9.92
+- Inn rooms: "Bamboo Rm" is now spelled out as "Bamboo Room" (room
+  choice list and the innkeeper's reply).
+
+CHANGES IN 0.9.91
+- Safety Wall (second warning): back to the original wording
+  ("LEAVE IMMEDIATELY! / OTHERWISE, YOU WILL BE / FORCIBLY REMOVED!").
+
 CHANGES IN 0.9.90
 - Battle: when several of the same enemy appear, the letter is now
   separated from the name ("Guerrilla Kite A" instead of
   "Guerrilla KiteA").
-- Safety Wall (second warning): reworded to fit "OTHERWISE," on the
+- (Reverted in 0.9.91) Safety Wall (second warning): reworded to fit "OTHERWISE," on the
   first line: "LEAVE AT ONCE! OTHERWISE, / YOU'LL BE FORCIBLY
   REMOVED!" ("LEAVE IMMEDIATELY! OTHERWISE," was 1 pixel too wide).
 
